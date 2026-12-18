@@ -157,13 +157,13 @@ document.querySelectorAll('.compare').forEach((box) => {
 
 // Visor de casos de porcelana
 const CASES = {
-  f: {
+  d: {
     label: 'Caso 01',
     shots: [
-      { src: 'assets/img/porcelana-f-frontal.jpg', name: 'Frontal',  alt: 'Caso 01 de carillas de porcelana — sonrisa de frente' },
-      { src: 'assets/img/porcelana-f-detalle.jpg', name: 'Detalle',  alt: 'Caso 01 de carillas de porcelana — detalle de las piezas' },
-      { src: 'assets/img/porcelana-f-lateral.jpg', name: 'Perfil',   alt: 'Caso 01 de carillas de porcelana — vista de perfil' },
-      { src: 'assets/img/porcelana-f-retrato.jpg', name: 'Retrato',  alt: 'Caso 01 de carillas de porcelana — retrato del paciente sonriendo' },
+      { src: 'assets/img/porcelana-d-frontal.jpg',       name: 'Frontal',       alt: 'Caso 01 de carillas de porcelana — sonrisa de frente' },
+      { src: 'assets/img/porcelana-d-amplia.jpg',        name: 'Sonrisa amplia', alt: 'Caso 01 de carillas de porcelana — sonrisa amplia' },
+      { src: 'assets/img/porcelana-d-tres-cuartos.jpg',  name: 'Tres cuartos',  alt: 'Caso 01 de carillas de porcelana — vista de tres cuartos' },
+      { src: 'assets/img/porcelana-d-lateral.jpg',       name: 'Perfil',        alt: 'Caso 01 de carillas de porcelana — vista de perfil' },
     ],
   },
   m: {
@@ -173,6 +173,14 @@ const CASES = {
       { src: 'assets/img/porcelana-m-lateral.jpg',   name: 'Perfil',  alt: 'Caso 02 de carillas de porcelana — vista de perfil' },
       { src: 'assets/img/porcelana-m-retrato.jpg',   name: 'Retrato', alt: 'Caso 02 de carillas de porcelana — retrato de la paciente sonriendo' },
       { src: 'assets/img/porcelana-m-retrato-2.jpg', name: 'Retrato II', alt: 'Caso 02 de carillas de porcelana — segundo retrato' },
+    ],
+  },
+  k: {
+    label: 'Caso 03',
+    shots: [
+      { src: 'assets/img/porcelana-k-frontal.jpg', name: 'Frontal',        alt: 'Caso 03 de carillas de porcelana — sonrisa de frente' },
+      { src: 'assets/img/porcelana-k-amplia.jpg',  name: 'Sonrisa amplia', alt: 'Caso 03 de carillas de porcelana — sonrisa amplia' },
+      { src: 'assets/img/porcelana-k-lateral.jpg', name: 'Perfil',         alt: 'Caso 03 de carillas de porcelana — vista de perfil' },
     ],
   },
 };
@@ -215,7 +223,7 @@ if (viewer) {
     t.classList.add('is-active'); t.setAttribute('aria-selected', 'true');
     render(t.dataset.case);
   }));
-  render('f');
+  render('d');
 }
 
 // Lightbox para galería y visor

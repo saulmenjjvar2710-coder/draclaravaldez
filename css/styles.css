@@ -1314,3 +1314,24 @@ body.lightbox-open { overflow: hidden; }
   .versus__table tbody th { font-size: 0.6rem; letter-spacing: 0.12em; width: 24%; }
   .versus__table td.is-best { font-size: 1rem; }
 }
+
+/* Pie de los casos de antes/después sin reseña */
+.bna__caption {
+  margin-top: 1.1rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+/* Pestañas del visor en celular: caben 3 o más casos */
+@media (max-width: 560px) {
+  .viewer__tabs { flex-wrap: wrap; }
+  .viewer__tab { flex: 1 1 0; min-width: 5.2rem; padding: 0.6rem 0.5rem; text-align: center; }
+  .viewer__tab small { display: none; }
+}
+
+/* Celular: el logo nunca empuja el botón del menú a otra línea */
+@media (max-width: 1023px) {
+  .header__logo { min-width: 0; max-width: calc(100% - 56px); }
+}
